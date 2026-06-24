@@ -17,4 +17,4 @@
 | [webserv](https://github.com/your-username/webserv) | C++ | Network · HTTP protocol | Non-blocking, single-threaded HTTP/1.1 web server built from scratch |
 | [minishell](https://github.com/your-username/minishell) | C | Shell · UNIX | A minimal Unix shell: parsing, pipes, redirections, processes |
 | [PmergeMe](https://github.com/your-username/PmergeMe) | C++ | Algorithm · Sorting | Ford-Johnson (merge-insertion) sort on two containers |
-| [Botdetrading](https://github.com/your-username/Botdetrading) | Python | Trading · Automation | Personal automated trading bot (market data & order automation) |
+| [IchiBot](https://github.com/your-username/Botdetrading) | Python | Trading · Automation | Personal automated trading bot (market data & order automation) |
