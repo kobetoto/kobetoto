@@ -33,5 +33,5 @@ Currently learning: `Kubernetes` `Argo CD` `Ansible` `Prometheus`
 
 ### 🧪 Side quests
 
-[IchiBot](https://github.com/kobetoto/IchiBot) (Python trading bot) · STARKNET Hackathon grant, Denver · Bitcoin network enthusiast
+[IchiBot](https://github.com/kobetoto/IchiBot) (Python trading bot) · STARKNET PRIVACY, Denver · Bitcoin network enthusiast
 
